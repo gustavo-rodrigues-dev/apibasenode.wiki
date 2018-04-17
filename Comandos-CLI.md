@@ -80,11 +80,15 @@ Para verificar se o código está dentro do padrão standard js
 npm run lint
 ```
 
+![](https://gustavobeavis.github.io/apibasenode/img/cliLint.png)
+
 Para verificar e corrigir automaticamente para o padrão standard js, caso não corrija ele aponta onde deve ajustar
 
 ```bash
 npm run lint:fix
 ```
+
+![](https://gustavobeavis.github.io/apibasenode/img/cliLintFix.png)
 
 ## Execução
 
