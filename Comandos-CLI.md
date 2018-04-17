@@ -143,3 +143,5 @@ npm run apidoc
 ```bash
 npm run apidoc:server
 ```
+
+![](https://gustavobeavis.github.io/apibasenode/img/docsServer.png)
