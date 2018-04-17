@@ -1,4 +1,3 @@
-# Estrutura
 O projeto é subdividido em três principais pilares, Domain, Http e Lib, sendo eles responsáveis por manipulação e abstração de camada de dados, controle da camada http e classes auxiliares respectivamente.
 
 - database
