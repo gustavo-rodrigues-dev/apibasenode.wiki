@@ -51,7 +51,9 @@ Sessão onde serão implementadas todas as rotas do sistema, elas deverão ser p
 
 ## test/functional
 Sessão responsável por conter todos os testes de integração, ou seja, os testes das rotas propriamente ditas, por ser um projeto BDD, nessa sessão recomenda-se um arquivo por arquivo de rota, de modo que você implemente o teste de todos ou dos principais comportamentos por rota.
+[Veja como executar os testes](https://github.com/gustavobeavis/apibasenode/wiki/Comandos-CLI#testes)
 
 ## test/unit
 Área responsável por conter todos os testes unitários do projeto, ou seja, todas as classes e funções utilitárias de modo individual. 
 *Obs*: Recomendo que nunca teste um dominio, um controlador ou rota nessa sessão, teste apenas arquivos indepodentes e auto contidos, pois toda a parte de domínio e controle já será implicitamente usado no teste funcional.
+[Veja como executar os testes](https://github.com/gustavobeavis/apibasenode/wiki/Comandos-CLI#testes)
