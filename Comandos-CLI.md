@@ -35,11 +35,13 @@ npm run db:seeder:destroy
 ```
 
 ## Build
-Para gerar a versão que será executada pela aplicação
+Para gerar a versão que será executada pela aplicação.
 
 ```bash
 npm run build
 ```
+
+![](https://gustavobeavis.github.io/apibasenode/img/cliBuild.png)
 
 ## Testes
 
@@ -50,18 +52,26 @@ Para execução de testes unitários e funcionais
 npm test
 ```
 
+![](https://gustavobeavis.github.io/apibasenode/img/cliTest.png)
+
 ### Analise de cobertura de testes
 Para verificar a cobertura de teste
 
-cli
+#### cli
+
 ```bash
 npm run cover
 ```
 
-web
+![](https://gustavobeavis.github.io/apibasenode/img/coverBash.png)
+
+#### web
+
 ```bash
 npm run coverserver
 ```
+
+![](https://gustavobeavis.github.io/apibasenode/img/coverTestServer.png)
 
 ### lint
 Para verificar se o código está dentro do padrão standard js
