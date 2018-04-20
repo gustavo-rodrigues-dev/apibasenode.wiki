@@ -27,4 +27,4 @@ Para teste local basta acessar:
 - http://localhost:8080 (COM PROXY REVERSO NGINX)
 
 #### Fazendo as requisições
-https://github.com/gustavobeavis/apibasenode/wiki/POSTMAN
+[Postman](https://github.com/gustavobeavis/apibasenode/wiki/POSTMAN)
