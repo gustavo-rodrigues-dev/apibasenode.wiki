@@ -103,7 +103,7 @@ npm start
 Usado durante o desenvolvimento para enxergar em tempo real as mudanças sem restartar.
 
 ```bash
-npm run startdev
+npm run start:dev
 ```
 
 ### modo debug
