@@ -1,4 +1,3 @@
-## Com Docker
 Caso você queira simular exatamente o seu ambiente final enquanto devolve.
 ![](https://gustavobeavis.github.io/apibasenode/img/docker-compose.png)
 
