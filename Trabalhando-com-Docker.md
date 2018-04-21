@@ -1,4 +1,14 @@
-Caso você queira simular exatamente o seu ambiente final enquanto devolve.
+## Arquitetura
+![](https://gustavobeavis.github.io/apibasenode/img/arquitetura.png) 
+
+A estrutra está dividia em três grupos, sendo a primeira a de proxy reverso, responsável por acessar diferentes instâncias da API, as APIs por sua vez acessam o mesmo banco.
+
+Em grandes linhas, você sempre terá um proxy reverso que delegará a alguma instância de API para processar a requisição, a aplicação por sua vez acessará o banco de dados.
+
+No Docker-compose e na configuração do NGINX deixei inicialmente uma instancia de API habilitada, de modo que você possa desenvolver e testar uma situação real passando ponto a ponto do proxy ao banco, mas em um ambiente de produção recomendo usar mais de uma instância e configure também, ou ainda, use Kubernets o Swarn para gerênciar seu workflow e fazer o scaling de acordo com a sua necessidade.
+
+## Iniciando sua aplicação
+
 ![](https://gustavobeavis.github.io/apibasenode/img/docker-compose.png)
 
 ```bash
